@@ -1,8 +1,8 @@
 # innosoft-innograma-1 
 
-* grupo 2 
+* Grupo 2 
 * Curso escolar: 2022/2023 
-* Asignatura: Evolución y gestión de la configuración 
+* Asignatura: Evolución y Gestión de la Configuración 
 
 ## Miembros del equipo
 
