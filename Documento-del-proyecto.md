@@ -27,19 +27,25 @@
 | Miembro del equipo | Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |
 | Gómez Serrano, Dámaris  | 24 | 1,248 | 6 | 9 | Descripción breve |
-|López Cubiles, Antonio José  | 6 | 331 | 16 | 2 | Descripción breve |
+| López Cubiles, Antonio José  | 6 | 331 | 16 | 2 | Descripción breve |
 | Moreno Granado, Iván   | 18 | 684 | 19 | 17 | Descripción breve |
 | Rivas Rosado, Miguel Ángel | 29 | 1054 | 18 | 8 | Descripción breve |
-| Sanabria Espárrago, Rafael  | 47 | 618 | 6 | 2 | Descripción breve |
-| **TOTAL** | 124 | 3900 | 65 | 38 | Descripción breve |
-
+| Sanabria Espárrago, Rafael  | 72 | 618 | 6 | 2 | Descripción breve |
+| **TOTAL** | 149 | 3900 | 65 | 38 | Descripción breve |
+***
+> Estas líneas están calculadas antes de realizar los despliegues y no cuentan las líneas de los ficheros de configuración que se crearon. Esto se debe a que al realizar el git fame al finalizar todos los commits salían resultados demasiado altos, como se ven en la siguiente imagen:
+>
+>![image](https://user-images.githubusercontent.com/64160615/208313539-d8e353f5-74b7-4a46-b6ab-28435af5b9f6.png)
+>
+> Esto puede deberse a que se se creó una carpeta nueva para organizar mejor el proyecto para los despliegues y Rafael movió todo lo referente al proyecto de Django a esa carpeta, además de realizar un collectstatic, que copiaba archivos de css que crearon Dámaris y Miguel e imágenes y por eso también aumentan sus líneas.
 
 > En cuanto al número de issues, no es realista, pues en la reunión inicial que realizamos para la definición y reparto de tareas, Iván fue creando las issues y los demás fuimos renombrándolas y asignándolas en grupo, así que en realidad todos hemos participado en la creación de las mismas. 
 
 
+
 ## Integración con otros equipos
 
-Como nuestro proyecto era Innosof-Single, este apartado no procede. 
+Como nuestro proyecto era Innosoft-Single, este apartado no procede. 
  
 
 ## Resumen Ejecutivo
