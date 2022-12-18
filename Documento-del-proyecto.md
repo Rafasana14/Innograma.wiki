@@ -236,15 +236,46 @@ En el caso en el que se quiera acceder desde web sin necesidad de instalar nada 
 Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deberá hacer uso de Docker Hub para poder descargar la imagen y lanzarla. Para ello debe hacer lo siguiente: 
 
 1. Iniciar sesión con una cuenta de Docker 
-1. Descargarse la imagen desde consola mediante el comando 
+2. Descargarse la imagen desde consola mediante el comando 
 ```
-docker pull rafsanesp/innograma:tag 
+docker pull rafsanesp/innograma:latest 
 ```
 3. Lanzar la imagen con el comando 
 ```
-docker run rafsanesp/innograma:tag
+docker run rafsanesp/innograma:latest
 ```
-4. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: [https://hub.docker.com/r/rafsanesp/innograma/tags](https://hub.docker.com/r/rafsanesp/innograma/tags) 
+4. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: 
+[localhost:8000 ](localhost:8000 ) 
+
+Si se quiere hacer build de la imagen del proyecto con Docker Compose
+
+1. Entrar en la carpeta base del proyecto si se quiere hacer un build del proyecto
+2. Ejecutar el siguiente comando:
+
+```
+docker build -t innograma:prueba . -f .\docker\Dockerfile
+    
+```
+
+3. Si se quiere ejecutar el proyecto con Docker Compose:
+
+Entrar en la carpeta docker-compose del proyecto y ejecutar el siguiente comando :
+
+```
+docker compose up
+```
+
+O si está situado fuera de la carpeta ejecutar el siguiente comando:
+
+```
+docker compose -f .\docker-compose\docker-compose.yml up
+```
+
+Para ejecutar el proyecto con Vagrant debe situarse dentro de la carpeta vagrant y ejecutar el comando:
+
+```
+vagrant up
+```
 
 
 ## Ejercicio de propuesta de cambio
@@ -296,19 +327,21 @@ Django-admin startproject innograma.
 
 Tras ello, accederá al al archivo settings.py y lo modificará para que quede asi: 
 
+```
 DATABASES = {‘default’:
   
-{‘ENGINE’: ‘django.db.backends.postgresql_psycopg2’, 
+{‘ENGINE’: ‘django.db.backends.postgresql_psycopg2’,
 
-‘NAME’: ‘innograma’, 
+‘NAME’: ‘innograma’,
 
-‘USER’: ‘admin’,‘ 
+‘USER’: ‘admin’,‘
 
 PASSWORD’: ‘password’,
  
-‘HOST’: ‘localhost’, 
+‘HOST’: ‘localhost’,
 
-‘PORT’: ‘’,}} 
+‘PORT’: ‘’,}}
+```
 
 Tras ello creará un superuser mediante el comando:
 
