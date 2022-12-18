@@ -240,11 +240,11 @@ Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deb
 ```
 docker pull rafsanesp/innograma:tag 
 ```
-1. Lanzar la imagen con el comando 
+3. Lanzar la imagen con el comando 
 ```
 docker run rafsanesp/innograma:tag
 ```
-1. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: [https://hub.docker.com/r/rafsanesp/innograma/tags](https://hub.docker.com/r/rafsanesp/innograma/tags) 
+4. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: [https://hub.docker.com/r/rafsanesp/innograma/tags](https://hub.docker.com/r/rafsanesp/innograma/tags) 
 
 
 ## Ejercicio de propuesta de cambio
