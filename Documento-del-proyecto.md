@@ -296,12 +296,18 @@ Django-admin startproject innograma.
 
 Tras ello, accederá al al archivo settings.py y lo modificará para que quede asi: 
 
-DATABASES = {‘default’:  
+DATABASES = {‘default’:
+  
 {‘ENGINE’: ‘django.db.backends.postgresql_psycopg2’, 
+
 ‘NAME’: ‘innograma’, 
+
 ‘USER’: ‘admin’,‘ 
-PASSWORD’: ‘password’, 
+
+PASSWORD’: ‘password’,
+ 
 ‘HOST’: ‘localhost’, 
+
 ‘PORT’: ‘’,}} 
 
 Tras ello creará un superuser mediante el comando:
@@ -344,8 +350,8 @@ git status
 ```
 
 Después añadirá los cambios mediante el comando:
-```
 
+```
 git add . 
 ```
 
