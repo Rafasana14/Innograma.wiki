@@ -92,6 +92,8 @@ A continuación, concretaremos qué modelos, vistas y templates tenemos creadas 
 Respecto al desarrollo de la aplicación Innograma, podemos dividir nuestro proceso de desarrollo en varios apartados a tratar independientemente. Estos apartados serán la gestión de incidencias, gestión del código fuente, diseño de casos de prueba y técnicas de automatización, proceso de integración continua, estrategias de despliegue y entrega, y por último estrategias de gestión de equipo. 
  
 **Gestión de incidencias**
+***
+
 Comenzando por la gestión de incidencias, se han creado dos plantillas de incidencias: una para reportar bugs o errores y otra para proponer funcionalidades nuevas. En la plantilla de errores, se especificará, al menos, un título corto y descriptivo, los pasos a seguir para obtener el error y el sistema en el que se ha ejecutado. En la plantilla para proponer funcionalidades nuevas, se especificará si dicha funcionalidad está asociada a un problema, la solución que le gustaría y las alternativas que se hayan considerado. 
 En todas las incidencias se deberá añadir a uno o varios encargados de solucionarla. También se debería añadir al menos tres etiquetas que especifiquen el tipo, la prioridad y el estado. Como etiquetas para asignar a dichas incidencias tenemos: bug y feat (para el tipo de incidencia), urgent, medium priority y low priority (para la prioridad de la incidencia), new, accepted, started, fixed y verified (para el estado de la incidencia), help wanted... 
 Además, se asociará a nuestro proyecto y se le asociará la columna del proyecto correspondiente (“To Do”, “In Progress”, “In review” o “Done”). A continuación, se creará una rama para la realización de la tarea.  
