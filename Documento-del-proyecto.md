@@ -265,34 +265,34 @@ git checkout task-037
 
 De esta forma, cambiará a la rama de la tarea 37 que se le ha asignado. A continuación, abrirá su entorno de desarrollo (nosotros hemos usado Visual Studio Code) y abrirá la carpeta del repositorio en él. Tras ello, deberá crear un entorno virtual. Primero deberá instalar virtualenv y virtualenwrapper: 
 
-'''
+```
 pip install virtualenvwrapper-win
-'''
+```
 
 Tras ello, se descargará el instalador de PostgreSQL desde su página y lo instalará, A continuación, creará el entorno virtual con el siguiente comando: 
 
-'''
+```
 virtualenv .Innograma 
-'''
+```
 
 Y lo activará con 
 
-'''
+```
 .Innograma\Scripts\activate 
-'''
+```
 
 Entonces, instalará Django y Psycog2: 
 
-'''
+```
 pip install Django 
 pip install psycopg2 
-'''
+```
 
 Entonces comenzará el proyecto mediante: 
 
-'''
+```
 Django-admin startproject innograma. 
-'''
+```
 
 Tras ello, accederá al al archivo settings.py y lo modificará para que quede asi: 
 
