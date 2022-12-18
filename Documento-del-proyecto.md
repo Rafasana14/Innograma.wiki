@@ -249,6 +249,53 @@ docker run rafsanesp/innograma:tag
 
 ## Ejercicio de propuesta de cambio
 
+A continuación, seguiremos con el caso de propuesta de cambio tratado en la Visión Global del Proceso de Desarrollo: “Queremos añadir una imagen a cada ponencia y evento, para que estas aparezcan en una página nueva que sirva de galería de jornadas de otros años en caso de que se marcaran como destacadas”. 
+
+Asumiremos que el miembro encargado de la tarea no tiene descargado el repositorio todavía. Para inicializarlo, entrará en la carpeta donde quiera clonar el repositorio y accederá a la consola de comandos escribiendo “cmd” en la barra de búsqueda y pulsando Enter. Una vez en la consola, escribirá el siguiente comando: 
+
+'''
+git clone https://github.com/Rafasana14/Innograma.git 
+'''
+
+Esto le creará una carpeta asociada al repositorio de GitHub. A continuación, entrará a dicha carpeta y abrirá la consola de comandos de nuevo. Aquí escribirá el comando 
+
+'''
+git checkout task-037 
+'''
+
+De esta forma, cambiará a la rama de la tarea 37 que se le ha asignado. A continuación, abrirá su entorno de desarrollo (nosotros hemos usado Visual Studio Code) y abrirá la carpeta del repositorio en él. Tras ello, deberá crear un entorno virtual. Primero deberá instalar virtualenv y virtualenwrapper: 
+
+'''
+pip install virtualenvwrapper-win
+'''
+
+Tras ello, se descargará el instalador de PostgreSQL desde su página y lo instalará, A continuación, creará el entorno virtual con el siguiente comando: 
+
+'''
+virtualenv .Innograma 
+'''
+
+Y lo activará con 
+
+'''
+.Innograma\Scripts\activate 
+'''
+
+Entonces, instalará Django y Psycog2: 
+
+'''
+pip install Django 
+pip install psycopg2 
+'''
+
+Entonces comenzará el proyecto mediante: 
+
+'''
+Django-admin startproject innograma. 
+'''
+
+Tras ello, accederá al al archivo settings.py y lo modificará para que quede asi: 
+
 ## Conclusiones y trabajo futuro
 
 Como conclusión para este proyecto, hemos aprendido sobre el proceso de gestión y configuración de un proyecto desde cero y las dificultades que puede presentar, además de las técnicas y herramientas disponibles para ello. Ha sido una experiencia enriquecedora y que nos ha permitido aprender de primera mano sobre este ámbito.
