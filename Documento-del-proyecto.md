@@ -162,7 +162,73 @@ Nuestro grupo es de tipo democrático, ya que todos los miembros pueden manipula
 En cuanto a la forma de comunicarnos, la comunicación formal se ha realizado a través de issues y pull requests de GitHub y la comunicación informal ha sido a través Discord, donde se han realizado tanto reuniones informales, como de trabajo, y reuniones informales 1 a 1 de naturaleza espontánea con el objetivo de ayudar a algún compañero a solucionar alguna duda o problema. 
 
 
+
+**Ejemplo de cambio en la aplicación **
+***
+
+A continuación, pondremos un ejemplo de cómo sería el proceso de desarrollo en caso de querer implementar un cambio en el sistema. El cambio que vamos a poner como ejemplo será el siguiente: “Queremos añadir una imagen a cada ponencia y evento, para que estas aparezcan en una página nueva que sirva de galería de jornadas de otros años en caso de que se marcaran como destacadas”. 
+
+En primer lugar, un miembro del equipo creará una issue del tipo de nueva funcionalidad (Etiqueta FEAT). En ella se incluirá la siguiente información: 
+ 
+Título: [FEAT] Task-037: Imágenes destacadas de eventos y ponencias 
+
+Descripción:  
+
+**¿Está funcionalidad está asociada a un problema? Por favor, descríbelo.**
+
+La funcionalidad no está asociada a un problema. 
+ 
+**Describe la solución que te gustaría** 
+
+La solución deseada consiste en la inclusión de un campo “url_imagen” en el modelo de eventos y de ponencias, y de un campo booleano “destacado”. Las imágenes de las ponencias y eventos con ese campo verdadero aparecerán en una página destinada a ello, que filtre las imágenes por año. 
+
+**Describe alternativas que hayas considerado** 
+
+Como alternativa, podría hacerse que esas imágenes destacadas aparezcan en la vista de bienvenida, en lugar de emplear una vista nueva. 
+
+**Contenido adicional** 
+
+No aplica. 
+ 
+Una vez redactado su contenido, se le asignarán uno o varios responsables, y una etiqueta de prioridad “medium priority” y una de “new”, y se colocará la issue en el tablero del proyecto en la columna “To Do”. Tras esto, el miembro del equipo que haya creado la issue creará una rama de nombre “task-037” para dicha tarea. 
+
+Cuando uno de los responsables decida encargarse de la tarea, cambiará el tag “new” por el tag “accepted”. Y una vez comience a implementarla, moverá la issue a la columna de “In Progress” y cambiará el tag “accepted” por “started”. A partir de aquí comenzaría el proceso de producción, que se explicará en el apartado de Ejercicio de Propuesta de Cambio. 
+
 ## Entorno de desarrollo
+
+El proyecto se ha desarrollado mediante entornos virtuales con Python versión 3.8.5. Hemos tomado esta decisión ya que queríamos desarrollar y ejecutar nuestra aplicación de forma aislada del sistema operativo, para hacer uso de dependencias sin la necesidad de ser instaladas en nuestro sistema operativo. Estas dependencias vienen dadas en nuestro archivo requirements.txt. 
+
+Hemos hecho uso de djangorestframework  con versión 3.14.0, que es una biblioteca de software para Django que proporciona herramientas y recursos para construir aplicaciones web basadas en los principios REST. 
+
+También contamos con PySocks versión 1.7.1, un módulo de Python que proporciona una implementación de los protocolos SOCKS para Python, para el establecimiento de conexiones de red a través de servidores proxy. 
+
+Para la gestión de paquetes de Python hemos usado la biblioteca setuptools. En concreto, la versión 57.4.0. 
+
+Como herramienta de edición de código fuente hemos usado Visual Studio Code todos los miembros del equipo, bajo el sistema operativo de Windows 10 (salvo un integrante que ha usado macOS Big Sur versión 11.6.4) y hemos empleado GitHub para la gestión de dicho código. 
+
+Para hacer uso de las sentencias SQL en estructuras de sintaxis más sencillas hemos usado sqlparse versión 0.4.3. 
+
+Por último, hemos hecho uso de psycopg2 versión 2.9.5. Dicho módulo de Python nos proporciona una interfaz para conectarnos a la base de datos PostgreSQL. 
+ 
+En estos entornos virtuales se ha trabajado con el framework Django, en concreto, con su versión 4.1.2. Django nos ha proporcionado un conjunto sólido de herramientas que nos ha facilitado tanto el desarrollo de la API como el desarrollo de la web que la soporta, mediante su sistema de plantillas, de base de datos, de autenticación. Hemos optado por este framework debido a su simplicidad y facilidad de uso, además de la buena documentación que recoge y la facilidad que nos proporciona a la hora de hacer una aplicación web de alta calidad y mantenible.  
+
+Para la base de datos hemos usado sqlite tanto en local, como en pythonanywhere y en la creación de la imagen de Docker, mientras que hemos utilizado postgres para el Docker Compose y en Vagrant. En un principio se quería llevar todo a cabo con postgress, pero pythonanywhere no nos permitía un plan gratuito para alojar nuestra aplicación con dicha herramienta. 
+
+Para la parte de pruebas de vista hemos contado con la herramienta Selenium. Para abrir las diferentes páginas webs además hemos necesitado ChromeDriver como controlador de navegación. Además de abrir las diferentes páginas nos ha permitido realizar diferentes acciones en ellas, como hacer click en botones o enlaces. En estos tests de vistas hemos verificado el contenido de cada una de ellas y asegurarnos de que se muestra todo lo que queremos. 
+
+Por otro lado, para las pruebas unitarias hemos usado la clase DjangoTestCase que nos proporciona el framework de Django. Esta clase nos permite crear casos de tests para nuestra aplicación. En nuestro caso le hemos dado uso para validar nuestro modelo, mediante operaciones CRUD. Nos ha permitido simular datos y hacer comprobaciones de ellos para ver si se obtiene un comportamiento esperado al realizar una operación. 
+
+Para la automatización de las pruebas hemos usado el servidor GitHub Actions mediante la creación de su workflow correspondiente. Además, hemos usado como herramienta de análisis de la calidad del código fuente Codacy. Nos ha permitido la revisión reiterada de dicho código y la obtención de un seguimiento de errores y problemas que puedan ocurrir. 
+
+Por otro lado, también hemos hecho uso de la herramienta Vagrant, que nos ha permitido gestionar entornos de desarrollo virtuales mediante la configuración de máquinas virtuales 
+
+En cuanto al despliegue se ha utilizado la herramienta pythonanywhere en su versión gratuita y docker desktop en Windows para poder crear la imagen de nuestra aplicación y ejecutarla en un contenedor. 
+
+Los usuarios pueden acceder a nuestro sistema siguiendo los siguientes pasos: 
+
+En el caso en el que se quiera acceder desde web sin necesidad de instalar nada tan sólo debe indicar la siguiente URL: [http://ivamorgra.pythonanywhere.com/] (http://ivamorgra.pythonanywhere.com/)
+
+Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deberá hacer uso de Docker Hub para poder descargar la imagen y lanzarla. Para ello debe hacer lo siguiente: 
 
 ## Ejercicio de propuesta de cambio
 
