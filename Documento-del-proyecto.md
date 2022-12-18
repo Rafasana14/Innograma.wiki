@@ -26,11 +26,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |------------- |
-| Gómez Serrano, Dámaris  |  HH  | 24 | 1,248 | 6 | 6 | Descripción breve |
-|López Cubiles, Antonio José  |  HH  | CC | LL | TT | II | Descripción breve |
-| Moreno Granado, Iván   |  HH  | CC | LL | TT | II | Descripción breve |
-| Rivas Rosado, Miguel Ángel | HH  | CC | LL | TT | II | Descripción breve |
-| Sanabria Espárrago, Rafael  |  HH  | CC | LL | TT | II | Descripción breve |
+| Gómez Serrano, Dámaris  |  HH  | 24 | 1,248 | 6 | 9 | Descripción breve |
+|López Cubiles, Antonio José  |  HH  | 6 | 331 | 16 | 2 | Descripción breve |
+| Moreno Granado, Iván   |  HH  | 18 | 684 | 19 | 17 | Descripción breve |
+| Rivas Rosado, Miguel Ángel | HH  | 29 | 1054 | 18 | 8 | Descripción breve |
+| Sanabria Espárrago, Rafael  |  HH  | 47 | 618 | 6 | 2 | Descripción breve |
+| **TOTAL** |  HH  | 124 | 3900 | 65 | 38 | Descripción breve |
 
 
 > En cuanto al número de issues, no es realista, pues en la reunión inicial que realizamos para la definición y reparto de tareas, Iván fue creando las issues y los demás fuimos renombrándolas y asignándolas en grupo, así que en realidad todos hemos participado en la creación de las mismas. 
