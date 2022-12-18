@@ -175,25 +175,27 @@ A continuación, pondremos un ejemplo de cómo sería el proceso de desarrollo e
 
 En primer lugar, un miembro del equipo creará una issue del tipo de nueva funcionalidad (Etiqueta FEAT). En ella se incluirá la siguiente información: 
  
-**Título:** [FEAT] Task-037: Imágenes destacadas de eventos y ponencias 
+```
+Título: [FEAT] Task-037: Imágenes destacadas de eventos y ponencias 
 
-**Descripción:**  
+Descripción:  
 
-_**¿Está funcionalidad está asociada a un problema? Por favor, descríbelo.**_
+¿Está funcionalidad está asociada a un problema? Por favor, descríbelo.
 
 La funcionalidad no está asociada a un problema. 
  
-_**Describe la solución que te gustaría**_
+Describe la solución que te gustaría
 
 La solución deseada consiste en la inclusión de un campo “url_imagen” en el modelo de eventos y de ponencias, y de un campo booleano “destacado”. Las imágenes de las ponencias y eventos con ese campo verdadero aparecerán en una página destinada a ello, que filtre las imágenes por año. 
 
-_**Describe alternativas que hayas considerado**_
+Describe alternativas que hayas considerado
 
 Como alternativa, podría hacerse que esas imágenes destacadas aparezcan en la vista de bienvenida, en lugar de emplear una vista nueva. 
 
-_**Contenido adicional**_ 
+Contenido adicional
 
 No aplica. 
+```
  
 Una vez redactado su contenido, se le asignarán uno o varios responsables, y una etiqueta de prioridad “medium priority” y una de “new”, y se colocará la issue en el tablero del proyecto en la columna “To Do”. Tras esto, el miembro del equipo que haya creado la issue creará una rama de nombre “task-037” para dicha tarea. 
 
