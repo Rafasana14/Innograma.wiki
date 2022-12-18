@@ -175,23 +175,23 @@ A continuación, pondremos un ejemplo de cómo sería el proceso de desarrollo e
 
 En primer lugar, un miembro del equipo creará una issue del tipo de nueva funcionalidad (Etiqueta FEAT). En ella se incluirá la siguiente información: 
  
-Título: [FEAT] Task-037: Imágenes destacadas de eventos y ponencias 
+**Título:** [FEAT] Task-037: Imágenes destacadas de eventos y ponencias 
 
-Descripción:  
+**Descripción:**  
 
-**¿Está funcionalidad está asociada a un problema? Por favor, descríbelo.**
+_**¿Está funcionalidad está asociada a un problema? Por favor, descríbelo.**_
 
 La funcionalidad no está asociada a un problema. 
  
-**Describe la solución que te gustaría** 
+_**Describe la solución que te gustaría**_
 
 La solución deseada consiste en la inclusión de un campo “url_imagen” en el modelo de eventos y de ponencias, y de un campo booleano “destacado”. Las imágenes de las ponencias y eventos con ese campo verdadero aparecerán en una página destinada a ello, que filtre las imágenes por año. 
 
-**Describe alternativas que hayas considerado** 
+_**Describe alternativas que hayas considerado**_
 
 Como alternativa, podría hacerse que esas imágenes destacadas aparezcan en la vista de bienvenida, en lugar de emplear una vista nueva. 
 
-**Contenido adicional** 
+_**Contenido adicional**_ 
 
 No aplica. 
  
@@ -236,8 +236,14 @@ En el caso en el que se quiera acceder desde web sin necesidad de instalar nada 
 Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deberá hacer uso de Docker Hub para poder descargar la imagen y lanzarla. Para ello debe hacer lo siguiente: 
 
 1. Iniciar sesión con una cuenta de Docker 
-1. Descargarse la imagen desde consola mediante el comando docker pull rafsanesp/innograma:tag 
-1. Lanzar la imagen con el comando docker run rafsanesp/innograma:tag
+1. Descargarse la imagen desde consola mediante el comando 
+```
+docker pull rafsanesp/innograma:tag 
+```
+1. Lanzar la imagen con el comando 
+```
+docker run rafsanesp/innograma:tag
+```
 1. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: [https://hub.docker.com/r/rafsanesp/innograma/tags](https://hub.docker.com/r/rafsanesp/innograma/tags) 
 
 
