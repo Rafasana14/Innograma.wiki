@@ -253,15 +253,15 @@ A continuación, seguiremos con el caso de propuesta de cambio tratado en la Vis
 
 Asumiremos que el miembro encargado de la tarea no tiene descargado el repositorio todavía. Para inicializarlo, entrará en la carpeta donde quiera clonar el repositorio y accederá a la consola de comandos escribiendo “cmd” en la barra de búsqueda y pulsando Enter. Una vez en la consola, escribirá el siguiente comando: 
 
-'''
+```
 git clone https://github.com/Rafasana14/Innograma.git 
-'''
+```
 
 Esto le creará una carpeta asociada al repositorio de GitHub. A continuación, entrará a dicha carpeta y abrirá la consola de comandos de nuevo. Aquí escribirá el comando 
 
-'''
+```
 git checkout task-037 
-'''
+```
 
 De esta forma, cambiará a la rama de la tarea 37 que se le ha asignado. A continuación, abrirá su entorno de desarrollo (nosotros hemos usado Visual Studio Code) y abrirá la carpeta del repositorio en él. Tras ello, deberá crear un entorno virtual. Primero deberá instalar virtualenv y virtualenwrapper: 
 
@@ -296,9 +296,87 @@ Django-admin startproject innograma.
 
 Tras ello, accederá al al archivo settings.py y lo modificará para que quede asi: 
 
+DATABASES = {‘default’:  
+{‘ENGINE’: ‘django.db.backends.postgresql_psycopg2’, 
+‘NAME’: ‘innograma’, 
+‘USER’: ‘admin’,‘ 
+PASSWORD’: ‘password’, 
+‘HOST’: ‘localhost’, 
+‘PORT’: ‘’,}} 
+
+Tras ello creará un superuser mediante el comando:
+
+```
+python manage.py createsuperuser 
+```
+
+Y finalmente, correrá el sevidor con:
+
+```
+python manage.py runserver 
+```
+
+Una vez comprobado que todo ha funcionado correctamente, el entorno vitual estará creado. 
+ 
+Una vez creado el entorno virtual, se accederá a él mediante los siguientes comandos: 
+
+```
+.Innograma\Scripts\activate
+```
+
+Y se arrancará el servidor mediante los comandos: 
+
+```
+cd innograma 
+python manage.py runserver --settings=Innograma.settings.local 
+```
+
+A continuación, se accederá a la aplicación mediante el enlace: [http://127.0.0.1:8000/ ](http://127.0.0.1:8000/ )
+
+Una vez todo esto haya funcionado correctamente, se comenzará a implementar el cambio en local. 
+
+Tras haber realizado todo el código necesario, el encargado de la tarea subirá los cambios a la rama de la tarea de la siguiente forma:
+ 
+Primero verificará que los cambios que va a subir son los correctos con:
+
+```
+git status 
+```
+
+Después añadirá los cambios mediante el comando:
+```
+
+git add . 
+```
+
+O con: 
+
+```
+git add <archivo> 
+```
+
+A continuación, podrá revisar de nuevo mediante git status que todo está en orden, y hará el siguiente commit: 
+
+```
+git commit –m “Code(task-037): Imágenes destacadas de eventos y ponencias” -m “Añade al modelo de eventos y ponencias los atributos Destacado y url_imagen y crea una vista para ver las imágenes de los eventos y ponencias destacados.” 
+```
+
+Tras este commit, se subirán los cambios mediante:
+
+```
+git push 
+```
+
+A continuación, el encargado deberá entrar al repositorio en el navegador y crear una pull request a develop para su commit. Al crearla indicará que la pull request es a la rama develop, y asignará a uno o varios encagados para su revisión. Por último, cambiará la issue de la tarea a la columna del tablero llamada “In Review”. 
+
+A partir de aquí, son los revisores los que deben acabar el proceso. Primero revisarán la pull request y arreglarán los conflictos que pueda tener. Tras ello, y tras cerciorase de que todo funciona correctamente, aceptarán la pull request. Una vez aceptada y hecho el merge a develop, cambiarán el tag de la issue de “started” a “verified”, cerrarán la issue, y la moverán de la columna del tablero “In Review” a “Done”. Con esto, el proceso de implementación del cambio ha finalizado. 
+
+
 ## Conclusiones y trabajo futuro
 
-Como conclusión para este proyecto, hemos aprendido sobre el proceso de gestión y configuración de un proyecto desde cero y las dificultades que puede presentar, además de las técnicas y herramientas disponibles para ello. Ha sido una experiencia enriquecedora y que nos ha permitido aprender de primera mano sobre este ámbito.
+Como conclusión para este proyecto, hemos aprendido sobre el proceso de gestión y configuración de un proyecto desde cero y las dificultades que puede presentar, además de las técnicas y herramientas disponibles para ello. 
+
+Ha sido una experiencia enriquecedora y que nos ha permitido aprender de primera mano sobre este ámbito.
  
 Como principales mejoras a nuestro proyecto se proponen las siguientes: 
 * Mejora de la apariencia del calendario 
