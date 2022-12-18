@@ -44,9 +44,13 @@ Como nuestro proyecto era Innosof-Single, este apartado no procede.
 ## Resumen Ejecutivo
 
 En este documento se detalla de manera específica la configuración que se ha llevado a cabo en la creación del proyecto. Para ello, se va a proceder a describir nuestro sistema en primer lugar. Esta descripción trata la propuesta y el uso esperado de nuestra aplicación y al comité al que va dirigido principalmente. Además, también describe la utilización, haciendo un resumen de los principales casos de uso del usuario. Por último, en este punto entramos en un foco más técnico donde se resuelven dudas como el tipo de arquitectura usada y las principales herramientas usadas (desde un foco de abstracción alto). 
+
 En segundo lugar, contamos con una visión global de los diferentes procesos de desarrollo. En este apartado se explica cómo hemos gestionado y ejecutado cada uno de los procesos mientras hemos ido desarrollando nuestro proyecto. En concreto, hablamos de la gestión de incidencias, gestión del código fuente, procesos de integración continua, automatización y diseño de pruebas y gestión de equipos. 
+
 Por otro lado, contamos también con un apartado de entorno de desarrollo, donde detallamos cuáles son las herramientas (junto a sus versiones) con las que se ha trabajado y, por tanto, son imprescindibles para la continuación del desarrollo del proyecto en un futuro. Se ha entrado en detalle en la finalidad de uso de cada una de ellas y el cómo se ha integrado en nuestro proyecto. 
+
 Para asegurarnos de que se entiende correctamente los anteriores apartados hemos indicado un ejercicio de propuesta de cambio, donde describimos paso a paso, los procesos que hay que seguir para incorporar ese cambio en nuestra aplicación, desde la creación del entorno de desarrollo suficiente para poder ejecutar la aplicación hasta la visualización e integración de dicha mejora en el código fuente del proyecto. 
+
 Por último, se ha añadido un apartado de conclusiones que hemos tomado mediante la comunicación por parte de todos los miembros del equipo y unas mejoras que podrían llevar a cabo en un futuro próximo cualquier persona interesada en el proyecto.
 
 
@@ -226,7 +230,7 @@ En cuanto al despliegue se ha utilizado la herramienta pythonanywhere en su vers
 
 Los usuarios pueden acceder a nuestro sistema siguiendo los siguientes pasos: 
 
-En el caso en el que se quiera acceder desde web sin necesidad de instalar nada tan sólo debe indicar la siguiente URL: [http://ivamorgra.pythonanywhere.com/] (http://ivamorgra.pythonanywhere.com/)
+En el caso en el que se quiera acceder desde web sin necesidad de instalar nada tan sólo debe indicar la siguiente URL: [http://ivamorgra.pythonanywhere.com/](http://ivamorgra.pythonanywhere.com/)
 
 Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deberá hacer uso de Docker Hub para poder descargar la imagen y lanzarla. Para ello debe hacer lo siguiente: 
 
