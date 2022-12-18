@@ -24,14 +24,14 @@
 
 ## Indicadores del proyecto
 
-| Miembro del equipo | Commits | LoC | Test | Issues | Incremento
-| ------------- | ------------- | ------------- |------------- |------------- |------------- |
-| Gómez Serrano, Dámaris  | 24 | 1,248 | 6 | 9 | Descripción breve |
-| López Cubiles, Antonio José  | 6 | 331 | 16 | 2 | Descripción breve |
-| Moreno Granado, Iván   | 18 | 684 | 19 | 17 | Descripción breve |
-| Rivas Rosado, Miguel Ángel | 29 | 1054 | 18 | 8 | Descripción breve |
-| Sanabria Espárrago, Rafael  | 72 | 618 | 6 | 2 | Descripción breve |
-| **TOTAL** | 149 | 3900 | 65 | 38 | Descripción breve |
+| Miembro del equipo | Commits | LoC | Test | Issues
+| ------------- | ------------- | ------------- |------------- |------------- |
+| Gómez Serrano, Dámaris  | 24 | 1,248 | 6 | 9 |
+| López Cubiles, Antonio José  | 6 | 331 | 16 | 2 |
+| Moreno Granado, Iván   | 18 | 684 | 19 | 17 |
+| Rivas Rosado, Miguel Ángel | 29 | 1054 | 18 | 8 |
+| Sanabria Espárrago, Rafael  | 72 | 618 | 6 | 2 |
+| **TOTAL** | 149 | 3900 | 65 | 38 |
 ***
 > Estas líneas están calculadas antes de realizar los despliegues y no cuentan las líneas de los ficheros de configuración que se crearon. Esto se debe a que al realizar el git fame al finalizar todos los commits salían resultados demasiado altos, como se ven en la siguiente imagen:
 >
