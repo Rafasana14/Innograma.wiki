@@ -110,7 +110,8 @@ Para la gestión del código fuente se ha utilizado la estrategia de ramas de Gi
  
 Título: tipo(rama): titulo 
 Descripción: breve descripción indicando que se ha modificado o añadido y por qué. 
-Siendo:   tipo = {init, docs, code, test, fix, refact, deploy, config...} 
+Siendo:   
+                tipo = {init, docs, code, test, fix, refact, deploy, config...} 
 
                 rama = rama a la que va dirigida dicho commit 
 
