@@ -92,6 +92,7 @@ A continuación, concretaremos qué modelos, vistas y templates tenemos creadas 
 Respecto al desarrollo de la aplicación Innograma, podemos dividir nuestro proceso de desarrollo en varios apartados a tratar independientemente. Estos apartados serán la gestión de incidencias, gestión del código fuente, diseño de casos de prueba y técnicas de automatización, proceso de integración continua, estrategias de despliegue y entrega, y por último estrategias de gestión de equipo. 
  
 
+
 **Gestión de incidencias**
 ***
 
@@ -99,9 +100,10 @@ Comenzando por la gestión de incidencias, se han creado dos plantillas de incid
 En todas las incidencias se deberá añadir a uno o varios encargados de solucionarla. También se debería añadir al menos tres etiquetas que especifiquen el tipo, la prioridad y el estado. Como etiquetas para asignar a dichas incidencias tenemos: bug y feat (para el tipo de incidencia), urgent, medium priority y low priority (para la prioridad de la incidencia), new, accepted, started, fixed y verified (para el estado de la incidencia), help wanted... 
 Además, se asociará a nuestro proyecto y se le asociará la columna del proyecto correspondiente (“To Do”, “In Progress”, “In review” o “Done”). A continuación, se creará una rama para la realización de la tarea.  
 Normalmente una issue recién creada quedará asignada a la columna “To Do”, es decir, pendiente de realizarse. Cuando el encargado de la misma comience con su tarea, la moverá a “In Progress”, y una vez finalizada y creada la pull request para el commit de dicha tarea, pasará a “In Review”. Finalmente, cuando el revisor asignado a la pull request la acepte, se cerrará la issue y moverá a la columna “Done”. 
- 
 
-**Gestión del código fuente **
+
+
+**Gestión del código fuente**
 ***
 
 Para la gestión del código fuente se ha utilizado la estrategia de ramas de GitFlow, en la cual encontramos la rama master, la develop y una rama para cada desarrollo de una nueva funcionalidad. Los commits se realizan a las ramas de funcionalidades (cuya nomenclatura es task-XXX, donde XXX es un número), siguiendo un formato que tiene la siguiente estructura:
@@ -116,7 +118,8 @@ Para subir cambios a la rama develop se realizarán pull requests. Estas pull re
 Finalmente, cabe mencionar que solo se mergearán cambios a la rama master desde la rama develop, tras una previa comprobación de que todo funciona correctamente. Además, la rama master puede verse modificada directamente con un commit, algo necesario para aspectos de despliegue, en el cual se cambian directamente sobre ella los ficheros de configuración del proyecto. 
  
 
-**Diseño de casos de pruebas **
+
+**Diseño de casos de pruebas**
 ***
 
 Respecto al diseño de pruebas, en primer lugar, hemos diseñado pruebas unitarias de modelo. Más adelante, hemos realizado pruebas de vista y, por último, hemos añadido pruebas de carga. Para las pruebas unitarias hemos diseñado escenarios de prueba positivos y negativos a la hora de realizar las operaciones de creación, edición y eliminación de cada tabla de nuestro modelo para comprobar la validación en la base de datos a la hora de realizar estas operaciones CRUD. En las pruebas de vistas hemos comprobado la gestión de las urls y las navegaciones a cada una de las páginas de la aplicación. 
@@ -124,6 +127,7 @@ Por último, para las pruebas de carga se han realizado en local ya que no hemos
 Las herramientas han sido el DjangoTestCase para las unitarias, selenium y chromedriver para las de interfaz y locust para las de carga. 
 Como automatización se ha usado un workflow de GitHubActions, que corre los tests cada vez que hay un push o una pull request a main y develop. 
  
+
 
 **Proceso de integración continua**
 ***
@@ -133,7 +137,8 @@ En la rama develop, hacemos una pull request cada vez que terminamos una tarea, 
 En cuanto a las estrategias de despliegue y entrega, hemos desplegado nuestra aplicación mediante contenedor y en un PaaS. Hemos utilizado Docker para crear la imagen, que ha sido subida a DockerHub. Como PaaS hemos utilizado pythonanywhere. El despliegue lo hacemos cada vez que hay un push a la rama main. No hemos conseguido implementar finalmente el despliegue continuo ya que pythonanywhere en su versión gratuita no da accesos a la clave SSH necesaria para realizarlo con GitHub Actions. 
  
 
-**Gestión de equipos **
+
+**Gestión de equipos**
 ***
 
 Por último, respecto a la gestión de equipo, nuestro proyecto es single, con lo cual únicamente somos un grupo trabajando en el proyecto. No hicimos una reunión inicial para conocernos debido a que ya hemos trabajado juntos en anteriores proyectos y tenemos buena dinámica de trabajo y buena compenetración. 
