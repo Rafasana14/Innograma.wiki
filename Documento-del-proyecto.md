@@ -86,7 +86,7 @@ A continuación, concretaremos qué modelos, vistas y templates tenemos creadas 
 * En cuanto a los **modelos**, tenemos creadas cuatro entidades o tablas: Evento, Ponente, Conferencia y Ponente_Conferencia. Como hemos comentado antes, cada uno de ellos tiene los siguientes atributos: 
 
   * **Evento:** título, descripción, fecha, lugar, aforo máximo, número de asistentes, premio y coste. Cabe mencionar que los atributos aforo máximo, número de asistentes, premio y coste son opcionales. 
-  * **Ponente:** nombre, apellidos, especialidades, empresa, correo, teléfono (que sigue el formato +999999999, impuesto con regexp) y otras formas de contacto. Los atributos empresa, correo y otras formas de contacto son opcionales. 
+  * **Ponente:** nombre, apellidos, especialidades, empresa, correo, teléfono (que sigue el formato +999999999, impuesto con regexp) y otras formas de contacto. Los atributos empresa, correo, teléfono y otras formas de contacto son opcionales. 
   * **Conferencia:** tema, fecha, espacio, aforo máximo y número de asistentes. Los atributos aforo máximo y número de asistentes son opcionales. 
   * **Ponente_Conferecia:** ponente y conferencia, siendo ambas foreign keys de los modelos Ponente y Conferencia, respectivamente. Las filas de esta tabla no se pueden repetir (tienen una condición unique). 
 
