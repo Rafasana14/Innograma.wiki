@@ -288,7 +288,7 @@ vagrant up
 
 ## Ejercicio de propuesta de cambio
 
-A continuación, seguiremos con el caso de propuesta de cambio tratado en la Visión Global del Proceso de Desarrollo: “Queremos añadir una imagen a cada ponencia y evento, para que estas aparezcan en una página nueva que sirva de galería de jornadas de otros años en caso de que se marcaran como destacadas”. 
+A continuación, seguiremos con el caso de propuesta de cambio tratado en la Visión Global del Proceso de Desarrollo: “Queremos añadir una imagen a cada ponencia y evento, para que estas aparezcan en una página nueva que sirva de galería de jornadas de otros años en caso de que se marcaran como destacadas”. Además de este cambio, otra propuesta podría ser la corrección de la página del calendario, ya que si el usuario crea un evento fuera de la misma semana en el que están todos los eventos ya creados, al mostrarse una única semana, el evento se añadiría a uno de estos días. Una posible solución podría ser que se mostraran en el calendario todas las semanas que tuvieran algún evento. Aun así, seguiremos con el primer ejemplo.
 
 Asumiremos que el miembro encargado de la tarea no tiene descargado el repositorio todavía. Para inicializarlo, entrará en la carpeta donde quiera clonar el repositorio y accederá a la consola de comandos escribiendo “cmd” en la barra de búsqueda y pulsando Enter. Una vez en la consola, escribirá el siguiente comando: 
 
