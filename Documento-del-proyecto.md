@@ -236,9 +236,9 @@ En el caso en el que se quiera acceder desde web sin necesidad de instalar nada 
 Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deberá hacer uso de Docker Hub para poder descargar la imagen y lanzarla. Para ello debe hacer lo siguiente: 
 
 1. Iniciar sesión con una cuenta de Docker 
-1. Descargarse la imagen desde consola mediante el comando docker pull nombre_imagen 
-1. Lanzar la imagen con el comando docker run nombre_imagen 
-1. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: URL 
+1. Descargarse la imagen desde consola mediante el comando docker pull rafsanesp/innograma:tag 
+1. Lanzar la imagen con el comando docker run rafsanesp/innograma:tag
+1. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: [https://hub.docker.com/r/rafsanesp/innograma/tags](https://hub.docker.com/r/rafsanesp/innograma/tags) 
 
 
 ## Ejercicio de propuesta de cambio
