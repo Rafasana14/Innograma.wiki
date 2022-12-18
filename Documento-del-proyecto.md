@@ -31,3 +31,16 @@
 | Moreno Granado, Iván   |  HH  | CC | LL | TT | II | Descripción breve |
 | Rivas Rosado, Miguel Ángel | HH  | CC | LL | TT | II | Descripción breve |
 | Sanabria Espárrago, Rafael  |  HH  | CC | LL | TT | II | Descripción breve |
+
+## Integración con otros equipos
+
+
+## Resumen Ejecutivo
+
+
+## Descripción del sistema
+
+## Indicadores del proyecto
+
+
+## Indicadores del proyecto
