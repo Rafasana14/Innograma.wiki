@@ -55,10 +55,11 @@ Además, el framework Django también usa un archivo de configuración denominad
 A continuación, concretaremos qué modelos, vistas y templates tenemos creadas en nuestro proyecto y de qué forma se integran, para que quede más clara la estructura de Innograma. 
  
 * En cuanto a los modelos, tenemos creadas cuatro entidades o tablas: Evento, Ponente, Conferencia y Ponente_Conferencia. Como hemos comentado antes, cada uno de ellos tiene los siguientes atributos: 
-* * Evento: título, descripción, fecha, lugar, aforo máximo, número de asistentes, premio y coste. Cabe mencionar que los atributos aforo máximo, número de asistentes, premio y coste son opcionales. 
-* * Ponente: nombre, apellidos, especialidades, empresa, correo, teléfono (que sigue el formato +999999999, impuesto con regexp) y otras formas de contacto. Los atributos empresa, correo y otras formas de contacto son opcionales. 
-* * Conferencia: tema, fecha, espacio, aforo máximo y número de asistentes. Los atributos aforo máximo y número de asistentes son opcionales. 
-* * Ponente_Conferecia: ponente y conferencia, siendo ambas foreign keys de los modelos Ponente y Conferencia, respectivamente. Las filas de esta tabla no se pueden repetir (tienen una condición unique). 
+  * Evento: título, descripción, fecha, lugar, aforo máximo, número de asistentes, premio y coste. Cabe mencionar que los atributos aforo máximo, número de asistentes, premio y coste son opcionales. 
+  * Ponente: nombre, apellidos, especialidades, empresa, correo, teléfono (que sigue el formato +999999999, impuesto con regexp) y otras formas de contacto. Los atributos empresa, correo y otras formas de contacto son opcionales. 
+  * Conferencia: tema, fecha, espacio, aforo máximo y número de asistentes. Los atributos aforo máximo y número de asistentes son opcionales. 
+  * Ponente_Conferecia: ponente y conferencia, siendo ambas foreign keys de los modelos Ponente y Conferencia, respectivamente. Las filas de esta tabla no se pueden repetir (tienen una condición unique). 
+
 
 > La tabla de Ponente_Conferencia es la que hace posible que se relacionen las conferencias o ponencias con sus ponentes mediante la creación de esta tabla intermedia, ya que se trata de una relación ManyToMany.  
  
