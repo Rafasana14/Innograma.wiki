@@ -320,65 +320,32 @@ Y lo activará con
 .Innograma\Scripts\activate 
 ```
 
-Entonces, instalará Django y Psycog2: 
+Entonces, instalará las dependencias, estando en la carpeta base del proyecto: 
 
 ```
-pip install Django 
-pip install psycopg2 
+pip install -r requirements.txt
 ```
 
-Entonces comenzará el proyecto mediante: 
+Ahora cambiará de carpeta con: 
 
 ```
-Django-admin startproject innograma. 
-```
-
-Tras ello, accederá al al archivo settings.py y lo modificará para que quede asi: 
-
-```
-DATABASES = {‘default’:
-  
-{‘ENGINE’: ‘django.db.backends.postgresql_psycopg2’,
-
-‘NAME’: ‘innograma’,
-
-‘USER’: ‘admin’,‘
-
-PASSWORD’: ‘password’,
- 
-‘HOST’: ‘localhost’,
-
-‘PORT’: ‘’,}}
+cd innograma
 ```
 
 Tras ello creará un superuser mediante el comando:
 
 ```
-python manage.py createsuperuser 
+python manage.py createsuperuser --settings=Innograma.settings.local
 ```
 
-Y finalmente, correrá el sevidor con:
+Y finalmente, correrá el servidor con:
 
 ```
-python manage.py runserver 
+python manage.py runserver --settings=Innograma.settings.local
 ```
 
-Una vez comprobado que todo ha funcionado correctamente, el entorno vitual estará creado. 
- 
-Una vez creado el entorno virtual, se accederá a él mediante los siguientes comandos: 
 
-```
-.Innograma\Scripts\activate
-```
-
-Y se arrancará el servidor mediante los comandos: 
-
-```
-cd innograma 
-python manage.py runserver --settings=Innograma.settings.local 
-```
-
-A continuación, se accederá a la aplicación mediante el enlace: [http://127.0.0.1:8000/ ](http://127.0.0.1:8000/ )
+A continuación, se accederá a la aplicación mediante el enlace: [http://localhost:8000/ ](http://localhost:8000/ )
 
 Una vez todo esto haya funcionado correctamente, se comenzará a implementar el cambio en local. 
 
