@@ -54,21 +54,55 @@ Además, el framework Django también usa un archivo de configuración denominad
  
 A continuación, concretaremos qué modelos, vistas y templates tenemos creadas en nuestro proyecto y de qué forma se integran, para que quede más clara la estructura de Innograma. 
  
-* En cuanto a los modelos, tenemos creadas cuatro entidades o tablas: Evento, Ponente, Conferencia y Ponente_Conferencia. Como hemos comentado antes, cada uno de ellos tiene los siguientes atributos: 
-  * Evento: título, descripción, fecha, lugar, aforo máximo, número de asistentes, premio y coste. Cabe mencionar que los atributos aforo máximo, número de asistentes, premio y coste son opcionales. 
-  * Ponente: nombre, apellidos, especialidades, empresa, correo, teléfono (que sigue el formato +999999999, impuesto con regexp) y otras formas de contacto. Los atributos empresa, correo y otras formas de contacto son opcionales. 
-  * Conferencia: tema, fecha, espacio, aforo máximo y número de asistentes. Los atributos aforo máximo y número de asistentes son opcionales. 
-  * Ponente_Conferecia: ponente y conferencia, siendo ambas foreign keys de los modelos Ponente y Conferencia, respectivamente. Las filas de esta tabla no se pueden repetir (tienen una condición unique). 
+* En cuanto a los **modelos**, tenemos creadas cuatro entidades o tablas: Evento, Ponente, Conferencia y Ponente_Conferencia. Como hemos comentado antes, cada uno de ellos tiene los siguientes atributos: 
+
+  * **Evento:** título, descripción, fecha, lugar, aforo máximo, número de asistentes, premio y coste. Cabe mencionar que los atributos aforo máximo, número de asistentes, premio y coste son opcionales. 
+  * **Ponente:** nombre, apellidos, especialidades, empresa, correo, teléfono (que sigue el formato +999999999, impuesto con regexp) y otras formas de contacto. Los atributos empresa, correo y otras formas de contacto son opcionales. 
+  * **Conferencia:** tema, fecha, espacio, aforo máximo y número de asistentes. Los atributos aforo máximo y número de asistentes son opcionales. 
+  * **Ponente_Conferecia:** ponente y conferencia, siendo ambas foreign keys de los modelos Ponente y Conferencia, respectivamente. Las filas de esta tabla no se pueden repetir (tienen una condición unique). 
 
 
 > La tabla de Ponente_Conferencia es la que hace posible que se relacionen las conferencias o ponencias con sus ponentes mediante la creación de esta tabla intermedia, ya que se trata de una relación ManyToMany.  
  
-* En cuanto a las vistas, tenemos un archivo views.py en el que están declaradas e implementadas todas las funciones y métodos que utilizamos para procesar las solicitudes y devolver la información necesaria que se utilizará después en las plantillas o templates. En este archivo tenemos, principalmente, los métodos dedicados a obtener, crear, actualizar y eliminar las entidades del modelo. También hay funciones dedicadas al inicio y cierre de sesión como administrador y otro método referente a la búsqueda de ponencias y eventos en el calendario introduciendo el año del que queramos obtener información.  
+* En cuanto a las **vistas**, tenemos un archivo views.py en el que están declaradas e implementadas todas las funciones y métodos que utilizamos para procesar las solicitudes y devolver la información necesaria que se utilizará después en las plantillas o templates. En este archivo tenemos, principalmente, los métodos dedicados a obtener, crear, actualizar y eliminar las entidades del modelo. También hay funciones dedicadas al inicio y cierre de sesión como administrador y otro método referente a la búsqueda de ponencias y eventos en el calendario introduciendo el año del que queramos obtener información.  
  
-* En cuanto a las plantillas, tenemos una carpeta denominada templates donde se encuentran todos los archivos html que utilizamos en la página. Entre ellos, se encuentra el template “plantillaBarraNavegacion.html”, que se incluye en todos los demás archivos, haciendo posible la visualización del menú superior para la navegación de los distintos apartados disponibles en la aplicación. Las demás son todas referentes a la visualización del listado de cada entidad del modelo, de la página de detalles de las mismas y de los formularios de creación y edición (puesto que se utiliza el mismo template para ambas operaciones CRUD), además de la plantilla de inicio de sesión como administrador y la del calendario.
+* En cuanto a las **plantillas**, tenemos una carpeta denominada templates donde se encuentran todos los archivos html que utilizamos en la página. Entre ellos, se encuentra el template “plantillaBarraNavegacion.html”, que se incluye en todos los demás archivos, haciendo posible la visualización del menú superior para la navegación de los distintos apartados disponibles en la aplicación. Las demás son todas referentes a la visualización del listado de cada entidad del modelo, de la página de detalles de las mismas y de los formularios de creación y edición (puesto que se utiliza el mismo template para ambas operaciones CRUD), además de la plantilla de inicio de sesión como administrador y la del calendario.
 
 ## Resumen Ejecutivo
 
+Respecto al desarrollo de la aplicación Innograma, podemos dividir nuestro proceso de desarrollo en varios apartados a tratar independientemente. Estos apartados serán la gestión de incidencias, gestión del código fuente, diseño de casos de prueba y técnicas de automatización, proceso de integración continua, estrategias de despliegue y entrega, y por último estrategias de gestión de equipo. 
+ 
+Gestión de incidencias 
+Comenzando por la gestión de incidencias, se han creado dos plantillas de incidencias: una para reportar bugs o errores y otra para proponer funcionalidades nuevas. En la plantilla de errores, se especificará, al menos, un título corto y descriptivo, los pasos a seguir para obtener el error y el sistema en el que se ha ejecutado. En la plantilla para proponer funcionalidades nuevas, se especificará si dicha funcionalidad está asociada a un problema, la solución que le gustaría y las alternativas que se hayan considerado. 
+En todas las incidencias se deberá añadir a uno o varios encargados de solucionarla. También se debería añadir al menos tres etiquetas que especifiquen el tipo, la prioridad y el estado. Como etiquetas para asignar a dichas incidencias tenemos: bug y feat (para el tipo de incidencia), urgent, medium priority y low priority (para la prioridad de la incidencia), new, accepted, started, fixed y verified (para el estado de la incidencia), help wanted... 
+Además, se asociará a nuestro proyecto y se le asociará la columna del proyecto correspondiente (“To Do”, “In Progress”, “In review” o “Done”). A continuación, se creará una rama para la realización de la tarea.  
+Normalmente una issue recién creada quedará asignada a la columna “To Do”, es decir, pendiente de realizarse. Cuando el encargado de la misma comience con su tarea, la moverá a “In Progress”, y una vez finalizada y creada la pull request para el commit de dicha tarea, pasará a “In Review”. Finalmente, cuando el revisor asignado a la pull request la acepte, se cerrará la issue y moverá a la columna “Done”. 
+ 
+Gestión del código fuente 
+Para la gestión del código fuente se ha utilizado la estrategia de ramas de GitFlow, en la cual encontramos la rama master, la develop y una rama para cada desarrollo de una nueva funcionalidad. Los commits se realizan a las ramas de funcionalidades (cuya nomenclatura es task-XXX, donde XXX es un número), siguiendo un formato que tiene la siguiente estructura: 
+Título: tipo(rama): titulo 
+Descripción: breve descripción indicando que se ha modificado o añadido y por qué. 
+Siendo:   tipo = {init, docs, code, test, fix, refact, deploy, config...} 
+                rama = rama a la que va dirigida dicho commit 
+                titulo = cambios importantes realizados 
+Para subir cambios a la rama develop se realizarán pull requests. Estas pull request las asociamos siempre a un par de revisores del equipo, diferentes al miembro que haya hecho la PR. Si alguno de los revisores ve algo extraño o se da cuenta de un error, lo dejará anotado mediante un comentario en la misma issue, exigiendo su cambio, hasta que se subsane dicho error. Por otro lado, si al revisar ven que todo funciona responde a dicha revisión aprobándola. Una vez se haya revisado que todo funciona correctamente, se aprueba la pull request y se mergea la tarea desde la rama de funcionalidad a develop. 
+Finalmente, cabe mencionar que solo se mergearán cambios a la rama master desde la rama develop, tras una previa comprobación de que todo funciona correctamente. Además, la rama master puede verse modificada directamente con un commit, algo necesario para aspectos de despliegue, en el cual se cambian directamente sobre ella los ficheros de configuración del proyecto. 
+ 
+Diseño de casos de pruebas 
+Respecto al diseño de pruebas, en primer lugar, hemos diseñado pruebas unitarias de modelo. Más adelante, hemos realizado pruebas de vista y, por último, hemos añadido pruebas de carga. Para las pruebas unitarias hemos diseñado escenarios de prueba positivos y negativos a la hora de realizar las operaciones de creación, edición y eliminación de cada tabla de nuestro modelo para comprobar la validación en la base de datos a la hora de realizar estas operaciones CRUD. En las pruebas de vistas hemos comprobado la gestión de las urls y las navegaciones a cada una de las páginas de la aplicación. 
+Por último, para las pruebas de carga se han realizado en local ya que no hemos conseguido hacerlas en el entorno de despliegue. 
+Las herramientas han sido el DjangoTestCase para las unitarias, selenium y chromedriver para las de interfaz y locust para las de carga. 
+Como automatización se ha usado un workflow de GitHubActions, que corre los tests cada vez que hay un push o una pull request a main y develop. 
+ 
+Proceso de integración continua 
+En el apartado del proceso de integración continua, hemos configurado el servidor GitHub Actions para que cada vez que se realice un push o una pull request a la rama main o a develop se ejecuten los tests de manera automática y mida la cobertura y calidad del código utilizando la herramienta Codacy.  
+En la rama develop, hacemos una pull request cada vez que terminamos una tarea, mientras que en main únicamente cuando terminamos una entrega por completo. No se suelen hacer push directos a estas ramas, pero se ha dado en algún caso concreto para arreglar algún error existente en ellas. 
+En cuanto a las estrategias de despliegue y entrega, hemos desplegado nuestra aplicación mediante contenedor y en un PaaS. Hemos utilizado Docker para crear la imagen, que ha sido subida a DockerHub. Como PaaS hemos utilizado pythonanywhere. El despliegue lo hacemos cada vez que hay un push a la rama main. No hemos conseguido implementar finalmente el despliegue continuo ya que pythonanywhere en su versión gratuita no da accesos a la clave SSH necesaria para realizarlo con GitHub Actions. 
+ 
+Gestión de equipos 
+Por último, respecto a la gestión de equipo, nuestro proyecto es single, con lo cual únicamente somos un grupo trabajando en el proyecto. No hicimos una reunión inicial para conocernos debido a que ya hemos trabajado juntos en anteriores proyectos y tenemos buena dinámica de trabajo y buena compenetración. 
+Nuestro grupo es de tipo democrático, ya que todos los miembros pueden manipular el código y tienen la misma autoridad para llevar a cabo las revisiones y los merge de las ramas.  
+En cuanto a la forma de comunicarnos, la comunicación formal se ha realizado a través de issues y pull requests de GitHub y la comunicación informal ha sido a través Discord, donde se han realizado tanto reuniones informales, como de trabajo, y reuniones informales 1 a 1 de naturaleza espontánea con el objetivo de ayudar a algún compañero a solucionar alguna duda o problema. 
 
 ## Descripción del sistema
 
