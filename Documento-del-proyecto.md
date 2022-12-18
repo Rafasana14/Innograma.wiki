@@ -109,13 +109,15 @@ Normalmente una issue recién creada quedará asignada a la columna “To Do”,
 Para la gestión del código fuente se ha utilizado la estrategia de ramas de GitFlow, en la cual encontramos la rama master, la develop y una rama para cada desarrollo de una nueva funcionalidad. Los commits se realizan a las ramas de funcionalidades (cuya nomenclatura es task-XXX, donde XXX es un número), siguiendo un formato que tiene la siguiente estructura:
  
 Título: tipo(rama): titulo 
+
 Descripción: breve descripción indicando que se ha modificado o añadido y por qué. 
+
 Siendo:   
-                tipo = {init, docs, code, test, fix, refact, deploy, config...} 
+* tipo = {init, docs, code, test, fix, refact, deploy, config...} 
 
-                rama = rama a la que va dirigida dicho commit 
+*                 rama = rama a la que va dirigida dicho commit 
 
-                titulo = cambios importantes realizados 
+*                 titulo = cambios importantes realizados 
 
 Para subir cambios a la rama develop se realizarán pull requests. Estas pull request las asociamos siempre a un par de revisores del equipo, diferentes al miembro que haya hecho la PR. Si alguno de los revisores ve algo extraño o se da cuenta de un error, lo dejará anotado mediante un comentario en la misma issue, exigiendo su cambio, hasta que se subsane dicho error. Por otro lado, si al revisar ven que todo funciona responde a dicha revisión aprobándola. Una vez se haya revisado que todo funciona correctamente, se aprueba la pull request y se mergea la tarea desde la rama de funcionalidad a develop. 
 Finalmente, cabe mencionar que solo se mergearán cambios a la rama master desde la rama develop, tras una previa comprobación de que todo funciona correctamente. Además, la rama master puede verse modificada directamente con un commit, algo necesario para aspectos de despliegue, en el cual se cambian directamente sobre ella los ficheros de configuración del proyecto. 
