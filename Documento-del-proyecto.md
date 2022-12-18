@@ -32,7 +32,25 @@
 | Rivas Rosado, Miguel Ángel | HH  | CC | LL | TT | II | Descripción breve |
 | Sanabria Espárrago, Rafael  |  HH  | CC | LL | TT | II | Descripción breve |
 
+
+> En cuanto al número de issues, no es realista, pues en la reunión inicial que realizamos para la definición y reparto de tareas, Iván fue creando las issues y los demás fuimos renombrándolas y asignándolas en grupo, así que en realidad todos hemos participado en la creación de las mismas. 
+
+
 ## Integración con otros equipos
+
+Como nuestro proyecto era Innosof-Single, este apartado no procede. 
+ 
+
+## Resumen Ejecutivo
+
+En este documento se detalla de manera específica la configuración que se ha llevado a cabo en la creación del proyecto. Para ello, se va a proceder a describir nuestro sistema en primer lugar. Esta descripción trata la propuesta y el uso esperado de nuestra aplicación y al comité al que va dirigido principalmente. Además, también describe la utilización, haciendo un resumen de los principales casos de uso del usuario. Por último, en este punto entramos en un foco más técnico donde se resuelven dudas como el tipo de arquitectura usada y las principales herramientas usadas (desde un foco de abstracción alto). 
+En segundo lugar, contamos con una visión global de los diferentes procesos de desarrollo. En este apartado se explica cómo hemos gestionado y ejecutado cada uno de los procesos mientras hemos ido desarrollando nuestro proyecto. En concreto, hablamos de la gestión de incidencias, gestión del código fuente, procesos de integración continua, automatización y diseño de pruebas y gestión de equipos. 
+Por otro lado, contamos también con un apartado de entorno de desarrollo, donde detallamos cuáles son las herramientas (junto a sus versiones) con las que se ha trabajado y, por tanto, son imprescindibles para la continuación del desarrollo del proyecto en un futuro. Se ha entrado en detalle en la finalidad de uso de cada una de ellas y el cómo se ha integrado en nuestro proyecto. 
+Para asegurarnos de que se entiende correctamente los anteriores apartados hemos indicado un ejercicio de propuesta de cambio, donde describimos paso a paso, los procesos que hay que seguir para incorporar ese cambio en nuestra aplicación, desde la creación del entorno de desarrollo suficiente para poder ejecutar la aplicación hasta la visualización e integración de dicha mejora en el código fuente del proyecto. 
+Por último, se ha añadido un apartado de conclusiones que hemos tomado mediante la comunicación por parte de todos los miembros del equipo y unas mejoras que podrían llevar a cabo en un futuro próximo cualquier persona interesada en el proyecto.
+
+
+## Descripción del sistema
 
 Se ha desarrollado una aplicación web para las jornadas Innosoft Days del curso 23/24 y en adelante. El objetivo de esta aplicación es el de aportar a los miembros del comité de programa de Innosoft una plataforma cómoda y accesible con la que gestionar las ponencias, eventos, calendario semanal de las jornadas y ponentes que asistirán a las mismas. Dado que es una aplicación para las jornadas de Innosoft Days, se ha creado una interfaz con una estética acorde al estilo de dicho evento y una gama cromática extraída del logotipo de ésta. La aplicación presenta una página de bienvenida con fotos de jornadas pasadas y una descripción de la propia aplicación. En la parte superior contamos en todo momento con una barra de navegación que ofrece las opciones “Inicio”, “Ponencias”, “Ponentes”, “Eventos”, “Calendario” y “Acceso Administrador”. 
  
@@ -68,7 +86,8 @@ A continuación, concretaremos qué modelos, vistas y templates tenemos creadas 
  
 * En cuanto a las **plantillas**, tenemos una carpeta denominada templates donde se encuentran todos los archivos html que utilizamos en la página. Entre ellos, se encuentra el template “plantillaBarraNavegacion.html”, que se incluye en todos los demás archivos, haciendo posible la visualización del menú superior para la navegación de los distintos apartados disponibles en la aplicación. Las demás son todas referentes a la visualización del listado de cada entidad del modelo, de la página de detalles de las mismas y de los formularios de creación y edición (puesto que se utiliza el mismo template para ambas operaciones CRUD), además de la plantilla de inicio de sesión como administrador y la del calendario.
 
-## Resumen Ejecutivo
+
+## Visión global del proceso de desarrollo
 
 Respecto al desarrollo de la aplicación Innograma, podemos dividir nuestro proceso de desarrollo en varios apartados a tratar independientemente. Estos apartados serán la gestión de incidencias, gestión del código fuente, diseño de casos de prueba y técnicas de automatización, proceso de integración continua, estrategias de despliegue y entrega, y por último estrategias de gestión de equipo. 
  
@@ -103,10 +122,6 @@ Gestión de equipos
 Por último, respecto a la gestión de equipo, nuestro proyecto es single, con lo cual únicamente somos un grupo trabajando en el proyecto. No hicimos una reunión inicial para conocernos debido a que ya hemos trabajado juntos en anteriores proyectos y tenemos buena dinámica de trabajo y buena compenetración. 
 Nuestro grupo es de tipo democrático, ya que todos los miembros pueden manipular el código y tienen la misma autoridad para llevar a cabo las revisiones y los merge de las ramas.  
 En cuanto a la forma de comunicarnos, la comunicación formal se ha realizado a través de issues y pull requests de GitHub y la comunicación informal ha sido a través Discord, donde se han realizado tanto reuniones informales, como de trabajo, y reuniones informales 1 a 1 de naturaleza espontánea con el objetivo de ayudar a algún compañero a solucionar alguna duda o problema. 
-
-## Descripción del sistema
-
-## Visión global del proceso de desarrollo
 
 
 ## Entorno de desarrollo
