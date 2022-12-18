@@ -239,6 +239,18 @@ Por otro lado, si el usuario prefiere tener el sistema instalado en consola, deb
 1. Lanzar la imagen con el comando docker run nombre_imagen 
 1. Acceder a cualquier navegador web e indicar la siguiente url en la barra de navegación: URL 
 
+
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
+
+Como conclusión para este proyecto, hemos aprendido sobre el proceso de gestión y configuración de un proyecto desde cero y las dificultades que puede presentar, además de las técnicas y herramientas disponibles para ello. Ha sido una experiencia enriquecedora y que nos ha permitido aprender de primera mano sobre este ámbito.
+ 
+Como principales mejoras a nuestro proyecto se proponen las siguientes: 
+* Mejora de la apariencia del calendario 
+* Añadir un iframe a nuestro calendario para permitir insertar una página web dentro de otra. 
+* Añadir una funcionalidad que actúe de recordatorio cuando se vaya acercando un evento o ponencia. 
+* Añadir una galería de fotos seccionada por años o ediciones. 
+* Añadir información sobre facturas, pedidos o presupuesto de cada edición. 
+* Añadir un apartado de personal encargado de cada ponencia. 
+* Registro de personal que interviene en cada una de las ediciones. 
